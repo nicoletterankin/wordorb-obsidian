@@ -1,6 +1,6 @@
 # Word Orb Vocabulary -- Obsidian Plugin
 
-Look up words, generate vocabulary notes, insert word cards, and take quizzes directly inside Obsidian. Powered by the Word Orb API (162K words, 47 languages, 226K lessons).
+Look up words, generate vocabulary notes, insert word cards, and take quizzes directly inside Obsidian. Powered by the Word Orb API (162K words, 47 languages).
 
 ## Features
 
@@ -25,7 +25,7 @@ Look up words, generate vocabulary notes, insert word cards, and take quizzes di
 
 ### Manual Installation
 
-1. Download `main.js`, `manifest.json`, and `styles.css` from the [latest release](https://github.com/lessonoftheday/wordorb-obsidian/releases).
+1. Download `main.js`, `manifest.json`, and `styles.css` from the [latest release](https://github.com/nicoletterankin/wordorb-obsidian/releases).
 2. Create a folder: `<vault>/.obsidian/plugins/wordorb-vocabulary/`
 3. Place the three files inside that folder.
 4. Restart Obsidian, then enable the plugin in Settings > Community plugins.
